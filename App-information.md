@@ -6,6 +6,6 @@ The camera page is able to take photos and save them to a gallery. This was done
 
 The list page allows the user to add tasks to a "to-do list". These tasks can be removed by swiping left or prioritized(showcased to the home page) by swiping right. You should be able to do a full swipe however I found that ionic browser can be a buggy with that feature so you can also just swipe until the button appears then just press that button. 
 
-The news page reads in from an external url to show news to the user.
+The news page reads in from an external url to show news of the area to the user.
 
 Calendar Page this is incomplete as I encountered issues and did not have time to fully implement it
